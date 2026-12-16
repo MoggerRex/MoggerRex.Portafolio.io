@@ -10,9 +10,11 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
 
 * **Tecnologías:** React, HTML5, CSS3, JavaScript
-* **Descripción:** Aplicación web Full Stack para comercio electrónico especificamente de tecnoglogía, buscando dar ofertas importantes para personas en busca de estos recursos.
-* **Mecánica Destacada:** Diseño original en el registro junto con persitencia de historial de compras y distintas ofertas como diferenciador principal de la tienda.
+* **Descripción:** Aplicación web de periodico en linea, dinamico y con impacto dramatico para revivir el sentimineto del periodico fisico en la nueva era de la tecnología con las nuevas generaciones.
+* **Mecánica Destacada:** Panel interactivo en forma de panal creado con js para explorar distintas abejas y conocer visualmente sus características, hábitat e importancia.
+<img width="400" height="191" alt="Abejas landing" src="https://github.com/user-attachments/assets/56d3890e-49aa-4e7d-8881-817b9ea2001f" />
 <img width="310" height="170" alt="Abejas juego" src="https://github.com/user-attachments/assets/74496549-0939-473a-835f-2a8c7cf7b3ad" />
+<img width="400" height="192" alt="Abejas planes pagos" src="https://github.com/user-attachments/assets/3caa0438-60d4-47a8-91ba-626184f21f57" />
 <img width="310" height="170" alt="Abejas inicio" src="https://github.com/user-attachments/assets/ed4157b3-a8b1-4692-990c-5ddfaf45f8ef" />
 
 ### "NovaShop" - *2026* - *Curso Codellege*
