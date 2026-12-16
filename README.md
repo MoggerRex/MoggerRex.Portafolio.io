@@ -6,6 +6,24 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 ## 💻 Desarrollo Web 
 
+### "NovaShop" - *2026*
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
+
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, MySQL (base de datos gestionada en MySQL Workbench)
+* **Descripción:** <!-- Escribe aquí la descripción del proyecto -->
+* **Mecánica Destacada:** <!-- Escribe aquí la mecánica destacada -->
+
+<table>
+  <tr>
+    <td width="50%"><img width="100%" alt="NovaShop - Landing page y exploración" src="assets/novashop/landing.gif" /></td>
+    <td width="50%"><img width="100%" alt="NovaShop - Proceso de compra" src="assets/novashop/compra.gif" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img width="100%" alt="NovaShop - Inicio de sesión y registro" src="assets/novashop/login-registro.gif" /></td>
+    <td width="50%"><img width="100%" alt="NovaShop - Hero de la página" src="assets/novashop/hero.jpg" /></td>
+  </tr>
+</table>
+
 ### "Véon" - *2026*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
 
