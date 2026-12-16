@@ -15,12 +15,12 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 <table>
   <tr>
-    <td width="50%"><img width="100%" alt="NovaShop - Landing page y exploración" src="assets/novashop/landing.gif" /></td>
-    <td width="50%"><img width="100%" alt="NovaShop - Proceso de compra" src="assets/novashop/compra.gif" /></td>
+    <td width="50%"><img width="100%" alt="NovaShop - Landing page y exploración" src="C:\Users\polo0\Documents\Leo Olivares\Documentos\assets\novashop\landing.gif" /></td>
+    <td width="50%"><img width="100%" alt="NovaShop - Proceso de compra" src="C:\Users\polo0\Documents\Leo Olivares\Documentos\assets\novashop\compra.gif" /></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" alt="NovaShop - Inicio de sesión y registro" src="assets/novashop/login-registro.gif" /></td>
-    <td width="50%"><img width="100%" alt="NovaShop - Hero de la página" src="assets/novashop/hero.jpg" /></td>
+    <td width="50%"><img width="100%" alt="NovaShop - Inicio de sesión y registro" src="C:\Users\polo0\Documents\Leo Olivares\Documentos\assets\novashop\login-registro.gif" /></td>
+    <td width="50%"><img width="100%" alt="NovaShop - Hero de la página" src="C:\Users\polo0\Documents\Leo Olivares\Documentos\assets\novashop\hero.jpg" /></td>
   </tr>
 </table>
 
