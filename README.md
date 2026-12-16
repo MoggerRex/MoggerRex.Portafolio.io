@@ -12,6 +12,8 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 * **Tecnologías:** React, HTML5, CSS3, JavaScript
 * **Descripción:** Aplicación web Full Stack para comercio electrónico especificamente de tecnoglogía, buscando dar ofertas importantes para personas en busca de estos recursos.
 * **Mecánica Destacada:** Diseño original en el registro junto con persitencia de historial de compras y distintas ofertas como diferenciador principal de la tienda.
+<img width="310" height="170" alt="Abejas juego" src="https://github.com/user-attachments/assets/74496549-0939-473a-835f-2a8c7cf7b3ad" />
+<img width="310" height="170" alt="Abejas inicio" src="https://github.com/user-attachments/assets/ed4157b3-a8b1-4692-990c-5ddfaf45f8ef" />
 
 ### "NovaShop" - *2026* - *Curso Codellege*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
