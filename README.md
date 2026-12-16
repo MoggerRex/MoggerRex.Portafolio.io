@@ -12,10 +12,10 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 * **Tecnologías:** React, HTML5, CSS3, JavaScript
 * **Descripción:** Aplicación web de periodico en linea, dinamico y con impacto dramatico para revivir el sentimineto del periodico fisico en la nueva era de la tecnología con las nuevas generaciones.
 * **Mecánica Destacada:** Panel interactivo en forma de panal creado con js para explorar distintas abejas y conocer visualmente sus características, hábitat e importancia.
-<img width="400" height="191" alt="Abejas landing" src="https://github.com/user-attachments/assets/56d3890e-49aa-4e7d-8881-817b9ea2001f" />
-<img width="310" height="170" alt="Abejas juego" src="https://github.com/user-attachments/assets/74496549-0939-473a-835f-2a8c7cf7b3ad" />
-<img width="400" height="192" alt="Abejas planes pagos" src="https://github.com/user-attachments/assets/3caa0438-60d4-47a8-91ba-626184f21f57" />
-<img width="310" height="170" alt="Abejas inicio" src="https://github.com/user-attachments/assets/ed4157b3-a8b1-4692-990c-5ddfaf45f8ef" />
+<img width="400" height="190" alt="Abejas landing" src="https://github.com/user-attachments/assets/56d3890e-49aa-4e7d-8881-817b9ea2001f" />
+<img width="400" height="190" alt="Abejas juego" src="https://github.com/user-attachments/assets/74496549-0939-473a-835f-2a8c7cf7b3ad" />
+<img width="400" height="190" alt="Abejas planes pagos" src="https://github.com/user-attachments/assets/3caa0438-60d4-47a8-91ba-626184f21f57" />
+<img width="400" height="190" alt="Abejas inicio" src="https://github.com/user-attachments/assets/ed4157b3-a8b1-4692-990c-5ddfaf45f8ef" />
 
 ### "NovaShop" - *2026* - *Curso Codellege*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
@@ -23,10 +23,10 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 * **Tecnologías:** React, HTML5, CSS3, JavaScript, MySQL (base de datos gestionada en MySQL Workbench)
 * **Descripción:** Aplicación web Full Stack para comercio electrónico especificamente de tecnoglogía, buscando dar ofertas importantes para personas en busca de estos recursos.
 * **Mecánica Destacada:** Diseño original en el registro junto con persitencia de historial de compras y distintas ofertas como diferenciador principal de la tienda.
-<img width="310" height="170" alt="landing" src="https://github.com/user-attachments/assets/e124c461-88ee-41af-bdce-c98e1f688e80" />
-<img width="310" height="170" alt="compra" src="https://github.com/user-attachments/assets/08159633-56c1-4d21-9a7b-77f90b6c501a" />
-<img width="310" height="170" alt="login-registro" src="https://github.com/user-attachments/assets/7e9a1e9d-2b06-48a4-b003-79f2d94c6cf4" />
-<img width="310" height="170" alt="hero" src="https://github.com/user-attachments/assets/fecd0c60-30ba-41f2-9f0c-40b0421ec218" />
+<img width="400" height="190" alt="landing" src="https://github.com/user-attachments/assets/e124c461-88ee-41af-bdce-c98e1f688e80" />
+<img width="400" height="190" alt="compra" src="https://github.com/user-attachments/assets/08159633-56c1-4d21-9a7b-77f90b6c501a" />
+<img width="400" height="190" alt="login-registro" src="https://github.com/user-attachments/assets/7e9a1e9d-2b06-48a4-b003-79f2d94c6cf4" />
+<img width="400" height="190" alt="hero" src="https://github.com/user-attachments/assets/fecd0c60-30ba-41f2-9f0c-40b0421ec218" />
 
 ### "Véon" - *2026*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
