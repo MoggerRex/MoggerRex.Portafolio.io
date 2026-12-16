@@ -6,7 +6,7 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 ## 💻 Desarrollo Web 
 
-### "¿NO VERDAD?" - *2026* - *Curso Codellege*
+### "¿NO VERDAD?" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
 
 * **Tecnologías:** React, HTML5, CSS3, JavaScript
@@ -17,7 +17,7 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 <img width="400" height="190" alt="Abejas planes pagos" src="https://github.com/user-attachments/assets/3caa0438-60d4-47a8-91ba-626184f21f57" />
 <img width="400" height="190" alt="Abejas inicio" src="https://github.com/user-attachments/assets/ed4157b3-a8b1-4692-990c-5ddfaf45f8ef" />
 
-### "NovaShop" - *2026* - *Curso Codellege*
+### "NovaShop" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
 
 * **Tecnologías:** React, HTML5, CSS3, JavaScript, MySQL (base de datos gestionada en MySQL Workbench)
