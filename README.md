@@ -6,6 +6,17 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 ## 💻 Desarrollo Web 
 
+### "Oddity" - *2026* - *Hackathon NASA Space Apps Challenge Monterrey*
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
+
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, three.js
+* **Descripción:** Aplicacion web y plataforma educativa retrofuturista sobre los retos de un alunizaje en el polo sur lunar, con datos oficiales de la nasa, libreria de misiones historicas, simulacion de viaje, modelo de negocios y aterrizaje en 3d.
+* **Mecánica Destacada:** Uso de 3D para simular aterrizajes lunares, con tecnologias como Three.js, Horizons, Moon Trek API, CesiumJS y PDS (Planetary Data System).
+<img width="400" height="190" alt="Oddityinicioymisionesclasicas-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/b41ce4a8-0fd8-40df-94ef-f3b48889dae2" />
+<img width="400" height="190" alt="Odditysimulaciondemision-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/851095d4-0347-4d58-bd5a-27ede7e55935" />
+<img width="400" height="190" alt="Odditydescargadesimulacion-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9af76e8f-a592-4d4c-ad6d-94fb00005278" />
+<img width="400" height="190" alt="Odditymision3D-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/a72e93ca-8806-49e3-81b3-8e9a641d31ad" />
+
 ### "Plaris" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
 
