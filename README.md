@@ -17,6 +17,17 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 <img width="400" height="190" alt="Plaris Tablas y grafico y analisis" src="https://github.com/user-attachments/assets/aaebc022-fc4c-48bf-88a5-328c60d62199" />
 <img width="400" height="190" alt="Plaris Perfil y guia" src="https://github.com/user-attachments/assets/35a19304-98ca-4116-8dc3-df35e7bdf708" />
 
+### "Waysball" - *2026*
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
+
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, Ngrok, MindAR
+* **Descripción:** Aplicacion web sobre la liga mexicana de beisball, enfocada en los 10 equipos de la zona norte, con escaneo de logos en realidad aumentada, trivia, minijuego, galeria desbloqueable y progresion de nivel.
+* **Mecánica Destacada:** Uso de realidad aumentada con ayuda de MindAR para volver escaneables los logos de los equipos e integración de modelos 3D.
+<img width="400" height="870" alt="Waysballequiposretos-ezgif com-optimize" src="https://github.com/user-attachments/assets/fbc0cc02-29f9-4a38-a5c4-267bf1ae95d0" />
+<img width="400" height="868" alt="Waysballtriviaygaleria-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fd0dc0bd-c3f6-4e34-a8b4-d323d1cdbff4" />
+<img width="400" height="873" alt="Wasyballminijuego-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9263112b-5105-48dd-9d2c-58f12cd5b57e" />
+<img width="400" height="711" alt="Wasyballrealidadaumentada-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/6eeb003f-efb7-4a58-bb59-80e54e584927" />
+
 ### "BIHQLAB" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
 
