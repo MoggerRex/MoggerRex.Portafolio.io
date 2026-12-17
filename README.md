@@ -6,6 +6,17 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 ## 💻 Desarrollo Web 
 
+### "Dasbhoard servicios, tienda y clientes" - *2026* - *Curso Codellege By Softtek x Meta*
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
+
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, MySQL (base de datos gestionada en MySQL Workbench)
+* **Descripción:** Dashboard de 3 distintos servicios, presentado en aplicacion web, diseñado para obtener, mostrar, eliminar, editar y filtrar todos los datos necesarios en cada una de las secciones.
+* **Mecánica Destacada:** Uso de express con node js para el api del backend, ademas de creacion de graficos para la demostración de vistas y datos.
+<img width="400" height="190" alt="Act Backend Servicios" src="https://github.com/user-attachments/assets/89772c66-bf5e-4c6f-924a-3f72a333ced1" />
+<img width="400" height="192" alt="Act Backend Tienda" src="https://github.com/user-attachments/assets/d0ac9a66-b945-4abf-bf01-0d6cea425a60" />
+<img width="400" height="191" alt="Act Backend Clientes" src="https://github.com/user-attachments/assets/986754e3-7a70-40a6-abbc-6eaabcb3b580" />
+<img width="1917" height="917" alt="Act Backend Dashboard img" src="https://github.com/user-attachments/assets/647b521b-7db6-408a-939c-9e6d33bfe709" />
+
 ### "¿NO VERDAD?" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
 
