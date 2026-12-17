@@ -1,4 +1,4 @@
-# 🎮 Portafolio de Proyectos — Leonardo Olivares
+<img width="400" height="191" alt="Plaris Tablas y grafico y analisis" src="https://github.com/user-attachments/assets/85ff063a-d66c-4d93-b074-351d757a1013" /><img width="400" height="190" alt="Plaris inicio" src="https://github.com/user-attachments/assets/4b2c9f68-e4ca-4608-94b6-f134988dc93b" /># 🎮 Portafolio de Proyectos — Leonardo Olivares
 
 Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis desarrollos más recientes en programación web, software e ingeniería de videojuegos.
 
@@ -6,14 +6,25 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 ## 💻 Desarrollo Web 
 
+### "Plaris" - *2026* - *Curso Codellege By Softtek x Meta*
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
+
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, Ollama
+* **Descripción:** Asesor financiero, registro de ingresos y gastos, analisis de metas con recomendaciones mediante Ollama y apoyo visual mediante tablas y graficos y lectura de archivos bancarios.
+* **Mecánica Destacada:** Uso del modelo llama3.2:3B de Ollama, ademas de darle 10 personalidades para explicaciones variadas.
+<img width="400" height="190" alt="Plaris inicio" src="https://github.com/user-attachments/assets/6453211c-aa1e-42a3-8cc4-0974c0c152d4" />
+<img width="400" height="190" alt="Plaris Agente y gasto" src="https://github.com/user-attachments/assets/4dbf5d17-0be7-4324-bd39-4361d0a2a45c" />
+<img width="400" height="190" alt="Plaris Tablas y grafico y analisis" src="https://github.com/user-attachments/assets/aaebc022-fc4c-48bf-88a5-328c60d62199" />
+<img width="400" height="190" alt="Plaris Perfil y guia" src="https://github.com/user-attachments/assets/35a19304-98ca-4116-8dc3-df35e7bdf708" />
+
 ### "BIHQLAB" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
 
-* **Tecnologías:** React, HTML5, CSS3, JavaScript, Ollama
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, Ollama
 * **Descripción:** Laboratorio de algoritmos de ordenamiento y busqueda, resuelve cualquier problema con graficos visuales, explicaciones paso a paso y asistencia de Ollama para una explicacion mas completa.
 * **Mecánica Destacada:** Uso del modelo llama3.2:3B de Ollama, ademas de darle 10 personalidades para explicaciones variadas.
 <img width="400" height="190" alt="BiqLab Binary Search" src="https://github.com/user-attachments/assets/016292e1-42d6-4dea-a3c5-52d94e3a73c4" />
-<img width="400" height="191" alt="BiqLab Hash search" src="https://github.com/user-attachments/assets/854b47fe-5ffd-425b-b660-bfc06865350d" />
+<img width="400" height="190" alt="BiqLab Hash search" src="https://github.com/user-attachments/assets/854b47fe-5ffd-425b-b660-bfc06865350d" />
 <img width="400" height="190" alt="BiqLab Insertion sort" src="https://github.com/user-attachments/assets/82b2967e-cf99-44fc-b572-f572145b52da" />
 <img width="400" height="190" alt="BiqLab Quicksort" src="https://github.com/user-attachments/assets/283b0d3a-0c18-45fa-a079-f06dee917a1f" />
 
