@@ -1,6 +1,18 @@
-# 🎮 Portafolio de Proyectos — Leonardo Olivares
+# 🎮 Portafolio de Proyectos, cursos y certificados — Leonardo Olivares
 
 Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis desarrollos más recientes en programación web, software e ingeniería de videojuegos.
+
+---
+
+## 💻 Cursos y Certificados
+
+### *Curso Codellege By Softtek x Meta* - *2026* 
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, MySQL, Ollama, Docker, SAM2, SAM3
+* **Descripción:** Desarrollo Full Stack y uso de IA Multimodal.
+* **Logro Destacado:** Ganador del Innova Tank con el proyecto y equipo "OnDressMe"
+<img width="400" height="190" alt="Premio de ganadores primer lugar de Innova Tank de Codellege" src="https://github.com/user-attachments/assets/91fb0031-a915-4870-8475-14246ef9d0ae" />
+<img width="400" height="190" alt="Certificado Codellege img" src="https://github.com/user-attachments/assets/99af16a6-a43b-418a-94de-d222bfe0c9cf" />
 
 ---
 
