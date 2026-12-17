@@ -7,7 +7,7 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 ## 💻 Desarrollo Web 
 
 ### "Plaris" - *2026* - *Curso Codellege By Softtek x Meta*
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
 
 * **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, Ollama
 * **Descripción:** Asesor financiero, registro de ingresos y gastos, analisis de metas con recomendaciones mediante Ollama y apoyo visual mediante tablas y graficos y lectura de archivos bancarios.
@@ -18,7 +18,7 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 <img width="400" height="190" alt="Plaris Perfil y guia" src="https://github.com/user-attachments/assets/35a19304-98ca-4116-8dc3-df35e7bdf708" />
 
 ### "BIHQLAB" - *2026* - *Curso Codellege By Softtek x Meta*
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![Ollama](https://img.shields.io/badge/Ollama-ffffff.svg?style=for-the-badge&logo=ollama&logoColor=black)&nbsp;
 
 * **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, Ollama
 * **Descripción:** Laboratorio de algoritmos de ordenamiento y busqueda, resuelve cualquier problema con graficos visuales, explicaciones paso a paso y asistencia de Ollama para una explicacion mas completa.
