@@ -1,4 +1,4 @@
-<img width="400" height="191" alt="Plaris Tablas y grafico y analisis" src="https://github.com/user-attachments/assets/85ff063a-d66c-4d93-b074-351d757a1013" /><img width="400" height="190" alt="Plaris inicio" src="https://github.com/user-attachments/assets/4b2c9f68-e4ca-4608-94b6-f134988dc93b" /># 🎮 Portafolio de Proyectos — Leonardo Olivares
+# 🎮 Portafolio de Proyectos — Leonardo Olivares
 
 Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis desarrollos más recientes en programación web, software e ingeniería de videojuegos.
 
@@ -11,7 +11,7 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 * **Tecnologías:** React, HTML5, CSS3, JavaScript, Python, Ollama
 * **Descripción:** Asesor financiero, registro de ingresos y gastos, analisis de metas con recomendaciones mediante Ollama y apoyo visual mediante tablas y graficos y lectura de archivos bancarios.
-* **Mecánica Destacada:** Uso del modelo llama3.2:3B de Ollama, ademas de darle 10 personalidades para explicaciones variadas.
+* **Mecánica Destacada:** Uso de los modelos llama3.2:3B y llama3.1.8B de Ollama para asesorias financieras con calculos matematicos y razonamiento logico personalizado para cada usuario.
 <img width="400" height="190" alt="Plaris inicio" src="https://github.com/user-attachments/assets/6453211c-aa1e-42a3-8cc4-0974c0c152d4" />
 <img width="400" height="190" alt="Plaris Agente y gasto" src="https://github.com/user-attachments/assets/4dbf5d17-0be7-4324-bd39-4361d0a2a45c" />
 <img width="400" height="190" alt="Plaris Tablas y grafico y analisis" src="https://github.com/user-attachments/assets/aaebc022-fc4c-48bf-88a5-328c60d62199" />
