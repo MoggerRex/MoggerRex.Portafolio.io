@@ -6,6 +6,17 @@ Bienvenido a mi portafolio profesional. Aquí encontrarás una selección de mis
 
 ## 💻 Desarrollo Web 
 
+### "BIHQLAB" - *2026* - *Curso Codellege By Softtek x Meta*
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
+
+* **Tecnologías:** React, HTML5, CSS3, JavaScript, Ollama
+* **Descripción:** Laboratorio de algoritmos de ordenamiento y busqueda, resuelve cualquier problema con graficos visuales, explicaciones paso a paso y asistencia de Ollama para una explicacion mas completa.
+* **Mecánica Destacada:** Uso del modelo llama3.2:3B de Ollama, ademas de darle 10 personalidades para explicaciones variadas.
+<img width="400" height="190" alt="BiqLab Binary Search" src="https://github.com/user-attachments/assets/016292e1-42d6-4dea-a3c5-52d94e3a73c4" />
+<img width="400" height="191" alt="BiqLab Hash search" src="https://github.com/user-attachments/assets/854b47fe-5ffd-425b-b660-bfc06865350d" />
+<img width="400" height="190" alt="BiqLab Insertion sort" src="https://github.com/user-attachments/assets/82b2967e-cf99-44fc-b572-f572145b52da" />
+<img width="400" height="190" alt="BiqLab Quicksort" src="https://github.com/user-attachments/assets/283b0d3a-0c18-45fa-a079-f06dee917a1f" />
+
 ### "Dasbhoard servicios, tienda y clientes" - *2026* - *Curso Codellege By Softtek x Meta*
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
 
